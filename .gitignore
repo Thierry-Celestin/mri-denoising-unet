@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints
+*.pth
+*.pt
+
+# Data
+data/
+dataset/
+IXI-T2-pairs/
+*.dcm
+
+# OS
+.DS_Store
+Thumbs.db
