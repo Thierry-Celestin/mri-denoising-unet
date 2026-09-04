@@ -15,6 +15,18 @@ The project demonstrates the complete workflow from DICOM loading and preprocess
 - Inspects low-performing slices to understand model limitations
 - Achieves approximately **35.5 dB PSNR** and **0.98 SSIM** on the validation data
 
+## Denoising Results
+
+<img width="880" height="595" alt="image" src="https://github.com/user-attachments/assets/00b07d42-fa8c-4898-b3f7-3103b72a1dfe" />
+
+**Validation performance**
+- PSNR: ≈ 35.5 dB
+- SSIM: ≈ 0.98
+
+The model substantially reduces noise while preserving the
+structural information of the MRI slices.
+
+
 ## Why This Project Matters
 
 MRI denoising aims to reduce image noise while preserving clinically relevant anatomical structure. The main challenge is improving visual quality without smoothing away important details.
